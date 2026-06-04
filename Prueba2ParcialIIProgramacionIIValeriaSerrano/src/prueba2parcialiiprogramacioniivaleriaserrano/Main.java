@@ -23,7 +23,7 @@ public class Main {
         do
         {
             System.out.println("GESTOR DE TAREAS\n=================\n1. Agregar tarea\n2. Mostrar Tareas \n3.Completar tarea\n4. Salir\nSelecciona una opción: ");
-            opcion= lea.nextInt();
+            opcion= lea.nextInt();lea.nextLine();
             try
             {
                 tareas.setFileTareas("tareas.txt");
@@ -36,6 +36,7 @@ public class Main {
                         tareas.leerTareas();
                         break;
                     case 3:
+                        tareas.completarTarea();
                         break;
                     case 4:
                         System.out.println("BYE");
